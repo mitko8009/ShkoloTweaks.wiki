@@ -1,1 +1,1 @@
-## **[Official Website](https://shkolotweaks.xyz/) • [Chrome Web Store](https://chromewebstore.google.com/detail/shkolotweaks/benlbhlopnomakndbgihpghghdcejpjc)**
+## **[Official Website](https://shkolotweaks.xyz/) • [Chrome Web Store](https://chromewebstore.google.com/detail/shkolotweaks/benlbhlopnomakndbgihpghghdcejpjc) • [FAQ](https://github.com/mitko8009/ShkoloTweaks/wiki/FAQ)**
