@@ -1,5 +1,3 @@
-## FAQ
-
 ### Will Shkolo Tweaks support NEISPUO (НЕИСПУО)?
 
 > Yes! It will support basic functionality that was introduced in Shkolo Tweaks *(e.g., Dark Theme; Rounded Theme)*, but nothing special for now.
