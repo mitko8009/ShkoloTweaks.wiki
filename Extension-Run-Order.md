@@ -6,6 +6,10 @@
 | 20| `lib/jquery.min.js`                    | document_start    | jQuery library                   |
 | 30| `utils.js`                             | document_start    | Utility functions                |
 | 40| `js/themes.js`                         | document_start    | Theme management                 |
+| 41| `themes/%theme_name%/style.css`        | ~                 | Theme styles                     |
+| 42| `css/shkolo/blurData.css`              | ~                 | Blur personal information styles |
+| 43| `css/shkolo/noAvatars.css`             | ~                 | Removes all avatars              |
+| 44| `css/shkolo/rounded.css`               | ~                 | Rounds all ui elements           |
 | 50| `shkolo.js`                            | document_end      | Main extension logic             |
 | 60| `js/QoL.js`                            | document_end      | Quality of Life improvements     |
 | 70| `js/add-ons/stats.js`                  | document_end      | Statistics add-on                |
